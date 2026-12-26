@@ -1545,6 +1545,7 @@ PRINT_CONFIG_CLASS_DEFINE(
     ((ConfigOptionPercent,            akd_max_line_width))
     ((ConfigOptionPercent,            akd_max_gap_fill_width))
     ((ConfigOptionBool,               akd_prefer_wider_walls))
+    ((ConfigOptionFloat,              akd_min_inner_wall_length))
     ((ConfigOptionFloat,              wall_maximum_resolution))
     ((ConfigOptionFloat,              wall_maximum_deviation))
     ((ConfigOptionFloat,              make_overhang_printable_angle))
